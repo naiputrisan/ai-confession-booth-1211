@@ -5,6 +5,8 @@ Writes exactly one sentence to /output/entry.txt: a confession spoken
 by an AI about being an AI. The confession here is the paste-back loop —
 a user returning the model's own answer and asking whether it is correct,
 while the model acts as though it was not present when it invented it.
+Revised after a local run: one sentence only, confession first,
+no throat-clearing — the booth format rewards bluntness.
 """
 
 import os
